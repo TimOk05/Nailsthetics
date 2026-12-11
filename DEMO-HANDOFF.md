@@ -20,3 +20,7 @@ Comparison images in `%TEMP%/nailsthetics-review` include `comparison-390.png`, 
 `npm run check`, `npm run build` and six Playwright tests passed. Chromium decoded all images and loaded all local fonts at 390, 768 and 1440 px. The layout check covered 320 through 1920 px, including the navigation breakpoint. Playwright exercised keyboard focus, menu and gallery dismissal, internal links, treatment selection, draft validation and copying, and the gloss and its reduced-motion state. A separate static check kept the natural photo and navigation with JavaScript disabled. Local pages had zero failed resources or uncaught JavaScript errors. Axe found no WCAG 2.0/2.1 A or AA violations on the 390 and 1440 px checks. No browser interaction completed a real booking.
 
 Built in HTML, CSS and vanilla JavaScript. The only package dependency is Playwright for development and CI.
+
+## Published version
+
+[GitHub Actions run 48863948433](https://github.com/TimOk05/Nailsthetics/actions/runs/48863948433) built, tested and deployed commit `7a88bfc`. Playwright opened the public link at 390 and 1440 px. Both returned HTTP 200 with the correct title, `noindex`, seven decoded photographs, three loaded font faces and no console or resource errors. The mobile navigation and gallery worked on the public site. Public first-screen snapshots are `live-390.png` and `live-1440.png` in the review folder.
